@@ -1,18 +1,18 @@
 galaxy_info:
   role_name: rhel9_cui
   author: ComplianceAsCode development team
-  description: DRAFT - Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)
+  description: Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)
 
   issue_tracker_url: https://github.com/ComplianceAsCode/content/issues
 
   license: BSD-3-Clause
 
-  min_ansible_version: 2.9
+  min_ansible_version: '2.16'
 
   platforms:
   - name: EL
     versions:
-    - 9
+    - '9'
 
   galaxy_tags:
   - system
