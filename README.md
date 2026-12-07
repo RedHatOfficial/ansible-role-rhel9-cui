@@ -1,7 +1,7 @@
-DRAFT - Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)
+Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)
 =========
 
-Ansible Role for DRAFT - Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)  
+Ansible Role for Unclassified Information in Non-federal Information Systems and Organizations (NIST 800-171)  
   
 Profile Description:  
 From NIST 800-171, Section 2.2:  
@@ -17,7 +17,7 @@ supplement the basic security requirements, are taken from the security controls
 in NIST Special Publication 800-53.  
 This profile configures Red Hat Enterprise Linux 9 to the NIST Special  
 Publication 800-53 controls identified for securing Controlled Unclassified  
-Information (CUI)."
+Information (CUI).
 
 The tasks that are used in this role are generated using OpenSCAP.
 See the OpenSCAP project for more details on Ansible playbook generation at [https://github.com/OpenSCAP/openscap](https://github.com/OpenSCAP/openscap)
@@ -28,7 +28,7 @@ see the ComplianceAsCode project at [https://github.com/ComplianceAsCode/content
 Requirements
 ------------
 
-- Ansible version 2.9 or higher
+- Ansible version 2.16 or higher
 
 Role Variables
 --------------
